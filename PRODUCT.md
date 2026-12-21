@@ -43,7 +43,7 @@ the aim freeze, which is bounded and paid.
 
 ## Capabilities and Constraints
 
-- Platforms and their state are data the author flips: Google Play (Android, free, open testing),
+- Platforms and their state are data the author flips: Google Play (Android, free, released),
   Steam (PC, Early Access, page in review as Coming Soon, app 5282020), itch.io (browser and Windows
   demo, draft until the Steam page is public), App Store (iOS, in Apple review). Only live stores
   get a link.
