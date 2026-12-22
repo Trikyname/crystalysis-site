@@ -29,8 +29,8 @@ se cambia a mano en EN y en ES.
 
 Toda frase sobre el juego se comprueba contra el GDD, el código o la tabla de localización del repo
 del juego antes de publicarla; la última copia larga verificada es el *About* de Steam. La
-divulgación de IA copia la de Steam (`.docs/reference/store-listing-copy.md` §12.1 en el repo del
-juego).
+divulgación de IA es la del press kit (`press.html`, fila «Uso de IA»): iconos, código y textos de
+tienda. No dice cómo se tradujo el juego; los idiomas se cuentan en la descripción.
 
 ## Ver en local
 

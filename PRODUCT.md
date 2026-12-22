@@ -61,10 +61,11 @@ the aim freeze, which is bounded and paid.
   tracked. The arena background (`arena.js`) is the game's own menu field of drifting outlined
   triangles, with a breakable crystal. The site does not invent a brand.
 - Name: Crystalysis. Developer: Trikyname (Álvaro Colom). Contact: trikyname@gmail.com.
-- AI disclosure, when stated, follows the Steam text: interface icons designed with an AI design
-  tool and edited by the developer; text written in English and Spanish and machine-translated into
-  the other eleven languages; code and store copy written with an AI assistant. Art is drawn by code
-  and audio is synthesized: never call either AI-generated.
+- AI disclosure, when stated, is the one in the press kit (`press.html`, "AI use"): interface icons
+  designed with an AI design tool and edited by the developer; code and store copy written with an
+  AI assistant and edited by the developer. It does not say how the game was translated: the
+  languages are counted in the game description, not here. Art is drawn by code and audio is
+  synthesized: never call either AI-generated.
 
 ## Evidence on Hand
 
